@@ -4,6 +4,7 @@
   "type": "module",
   "description": "Cron Atlas — Cron Expression Validator, Humanizer & Next-Run Simulator API + UI",
   "scripts": {
+    "build": "npm test",
     "test": "node --test test/cron.test.mjs"
   }
 }
